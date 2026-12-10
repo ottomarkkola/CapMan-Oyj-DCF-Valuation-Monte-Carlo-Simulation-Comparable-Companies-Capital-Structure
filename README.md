@@ -13,14 +13,14 @@ The operating business is valued using an **FCFF-based DCF**, while CapMan's inv
 
 The model includes:
 
-- **AUM Forecasting** – historical and projected assets under management by investment area
-- **Operating DCF** – revenue, operating EBIT, FCFF and terminal value
-- **Portfolio NAV** – balance-sheet investments valued separately from operating earnings
-- **Capital Structure** – CAPM, cost of equity, cost of debt and WACC
-- **Comparable Companies Analysis** – FY2025A EV/Revenue, EV/EBIT and P/E benchmarking
-- **Monte Carlo Simulation** – fair value distribution based on simulated WACC and terminal growth assumptions
-- **Historical Financial Statements** – income statement, balance sheet and cash flow statement
-- **Market Data Analysis** – share price history, ROE, volatility and beta
+- **AUM Forecasting** - historical and projected assets under management by investment area
+- **Operating DCF** - revenue, operating EBIT, FCFF and terminal value
+- **Portfolio NAV** - balance-sheet investments valued separately from operating earnings
+- **Capital Structure** - CAPM, cost of equity, cost of debt and WACC
+- **Comparable Companies Analysis** - FY2025A EV/Revenue, EV/EBIT and P/E benchmarking
+- **Monte Carlo Simulation** - fair value distribution based on simulated WACC and terminal growth assumptions
+- **Historical Financial Statements** - income statement, balance sheet and cash flow statement
+- **Market Data Analysis** - share price history, ROE, volatility and beta
 
 ## Comparable Companies
 
